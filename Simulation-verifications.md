@@ -1,3 +1,9 @@
+## Install the `hmstem' package from github
+```
+if (!require("remotes")) install.packages("remotes")
+remotes::install_github("slzhang-fd/hmstem")
+```
+
 ## Simulation for 2-factor hierarchical model estimation function `hiera_2factor()`
 <div align="center">
 <img src="https://latex.codecogs.com/svg.latex?\inline&space;\dpi{300}&space;\huge&space;Y_{jit}^*&space;=&space;\boldsymbol{x}_i^\top\boldsymbol{\beta}&space;&plus;&space;\boldsymbol{v}_j&plus;\boldsymbol{u}_{ji}&space;&plus;&space;\boldsymbol{e}_{jit}" title="\huge Y_{jit}^* = \boldsymbol{x}_i^\top\boldsymbol{\beta} + \boldsymbol{v}_j+\boldsymbol{u}_{ji} + \boldsymbol{e}_{jit}" />
