@@ -47,7 +47,7 @@ V_all <- rmvnorm(J, sigma = B_v %*% t(B_v))
 Y_star <- x_covs %*% coeffs + U_all[i_ind,] + V_all[j_ind,] + rmvnorm(NN, sigma = B_e %*% t(B_e))
 Y <- 1 * (Y_star>0)
 
-system.time(res1 <- hiera_stem1(Y, x_covs, j_ind, i_ind, max_steps = 500))
+system.time(res1 <- hiera_2factor(Y, x_covs, j_ind, i_ind, max_steps = 500))
 
 coeffs
 matrix(colMeans(res1[[1]][-(1:250),]),p,4)
