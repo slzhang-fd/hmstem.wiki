@@ -1,4 +1,4 @@
-## Install the `hmstem' package from github
+## Install the `hmstem` package from github
 ```
 ## install required packages
 required_packages <- c("remotes", "truncnorm", "mvtnorm")
