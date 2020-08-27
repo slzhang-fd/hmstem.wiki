@@ -1,12 +1,3 @@
-## Install the `hmstem` package from github
-```
-## install required packages
-required_packages <- c("remotes", "truncnorm", "mvtnorm")
-new_packages <- required_packages[!(required_packages %in% installed.packages()[,"Package"])]
-if(length(new_packages)) install.packages(new_packages)
-
-remotes::install_github("slzhang-fd/hmstem")
-```
 
 ## Simulation for 2-factor hierarchical model estimation function `hiera_2factor()`
 <div align="center">
