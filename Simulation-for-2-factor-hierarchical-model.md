@@ -1,8 +1,7 @@
 
 ## Simulation for 2-factor hierarchical model estimation function `hiera_2factor()`
-<div align="center">
-<img src="https://latex.codecogs.com/svg.latex?\inline&space;\dpi{300}&space;\huge&space;Y_{jit}^*&space;=&space;\boldsymbol{x}_i^\top\boldsymbol{\beta}&space;&plus;&space;\boldsymbol{v}_j&plus;\boldsymbol{u}_{ji}&space;&plus;&space;\boldsymbol{e}_{jit}" title="\huge Y_{jit}^* = \boldsymbol{x}_i^\top\boldsymbol{\beta} + \boldsymbol{v}_j+\boldsymbol{u}_{ji} + \boldsymbol{e}_{jit}" />
-</div>
+
+<img src="https://latex.codecogs.com/svg.latex?\LARGE&space;Y_{jit}^*&space;=&space;\boldsymbol{x}_{jit}^\top\boldsymbol{\beta}&space;&plus;&space;\boldsymbol{v}_j&plus;\boldsymbol{u}_{ji}&space;&plus;&space;\boldsymbol{e}_{jit}" title="\LARGE Y_{jit}^* = \boldsymbol{x}_{jit}^\top\boldsymbol{\beta} + \boldsymbol{v}_j+\boldsymbol{u}_{ji} + \boldsymbol{e}_{jit}" />
 
 ```
 library(truncnorm)
