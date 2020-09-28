@@ -17,3 +17,7 @@ remotes::install_github("slzhang-fd/hmstem")
 ```
 
 ## Usage 
+Check two examples in 
+- [Two-factor-hierarchical-model!](https://github.com/slzhang-fd/hmstem/wiki/1.-Two-factor-hierarchical-model)
+- [Three-factor-hierarchical-model!](https://github.com/slzhang-fd/hmstem/wiki/2.-Three-factor-hierarchical-model)
+
