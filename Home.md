@@ -9,7 +9,7 @@
 ## Install the `hmstem` package from github
 ```
 ## install required packages
-required_packages <- c("remotes", "truncnorm", "mvtnorm")
+required_packages <- c("remotes", "truncnorm", "mvtnorm", "Matrix", "MCMCpack", "matrixcalc")
 new_packages <- required_packages[!(required_packages %in% installed.packages()[,"Package"])]
 if(length(new_packages)) install.packages(new_packages)
 
